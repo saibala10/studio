@@ -3,7 +3,7 @@
 
 import { useState, useMemo } from "react";
 import {
-  DollarSign,
+  IndianRupee,
   Percent,
   Calendar,
   Sparkles,
@@ -32,9 +32,9 @@ import {
 import { AITips } from "./ai-tips";
 import { Label } from "@/components/ui/label";
 
-const currencyFormatter = new Intl.NumberFormat("en-US", {
+const currencyFormatter = new Intl.NumberFormat("en-IN", {
   style: "currency",
-  currency: "USD",
+  currency: "INR",
   maximumFractionDigits: 0,
 });
 
@@ -88,7 +88,7 @@ export function Calculator() {
                 htmlFor="principal-slider"
                 className="flex items-center gap-2 text-lg"
               >
-                <DollarSign className="h-5 w-5 text-primary" />
+                <IndianRupee className="h-5 w-5 text-primary" />
                 Investment Amount
               </Label>
               <span className="text-xl font-semibold text-primary">
